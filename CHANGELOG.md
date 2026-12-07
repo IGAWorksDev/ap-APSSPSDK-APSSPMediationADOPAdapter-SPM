@@ -10,22 +10,15 @@
 ## 최소 요구사항
 
 | 항목 | 요구 버전 |
-|---|---|
-| **APSSPSDK (코어)** | `3.4.0` 이상 |
-| **iOS Deployment Target** | **`13.0` 이상** |
-| Swift Tools | `5.9` 이상 |
-| 네트워크 SDK | `GoogleMobileAds` |
+|---
 
-**설치**
+## 13130000.0.2
 
-```swift
-.package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationADOPAdapter-SPM.git",
-         exact: "13130000.0.0")
-```
+GoogleMobileAds `13.13.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
 
-> `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
-
----
+2026-12-07
 
 ## 13130000.0.0
 
@@ -35,6 +28,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-11-24
 
+## 13120000.0.2
+
+GoogleMobileAds `13.12.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13120000.0.0
 
 GoogleMobileAds `13.12.0` 대응
@@ -42,6 +43,14 @@ GoogleMobileAds `13.12.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-11-24
+
+## 13110000.0.2
+
+GoogleMobileAds `13.11.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13110000.0.0
 
@@ -51,6 +60,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-10-15
 
+## 13100000.0.2
+
+GoogleMobileAds `13.10.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13100000.0.0
 
 GoogleMobileAds `13.10.0` 대응
@@ -58,6 +75,14 @@ GoogleMobileAds `13.10.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-10-15
+
+## 13090000.0.2
+
+GoogleMobileAds `13.9.0` 대응 · SPM 개별 배포 시작
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13090000.0.1
 
@@ -75,6 +100,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13080000.0.2
+
+GoogleMobileAds `13.8.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13080000.0.1
 
 GoogleMobileAds `13.8.0` 대응
@@ -90,6 +123,14 @@ GoogleMobileAds `13.8.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13070000.0.2
+
+GoogleMobileAds `13.7.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13070000.0.1
 
@@ -107,6 +148,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13060000.0.2
+
+GoogleMobileAds `13.6.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13060000.0.1
 
 GoogleMobileAds `13.6.0` 대응
@@ -122,6 +171,14 @@ GoogleMobileAds `13.6.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13050000.0.2
+
+GoogleMobileAds `13.5.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13050000.0.1
 
@@ -139,6 +196,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13040000.0.2
+
+GoogleMobileAds `13.4.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13040000.0.1
 
 GoogleMobileAds `13.4.0` 대응
@@ -154,6 +219,14 @@ GoogleMobileAds `13.4.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13030000.0.2
+
+GoogleMobileAds `13.3.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13030000.0.1
 
@@ -171,6 +244,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13020000.0.2
+
+GoogleMobileAds `13.2.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13020000.0.1
 
 GoogleMobileAds `13.2.0` 대응
@@ -186,6 +267,14 @@ GoogleMobileAds `13.2.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 13010000.0.2
+
+GoogleMobileAds `13.1.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 13010000.0.1
 
@@ -203,6 +292,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 13000000.0.2
+
+GoogleMobileAds `13.0.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 13000000.0.1
 
 GoogleMobileAds `13.0.0` 대응
@@ -218,6 +315,14 @@ GoogleMobileAds `13.0.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 12140000.0.2
+
+GoogleMobileAds `12.14.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 12140000.0.1
 
@@ -235,6 +340,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 12130000.0.2
+
+GoogleMobileAds `12.13.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 12130000.0.1
 
 GoogleMobileAds `12.13.0` 대응
@@ -250,6 +363,14 @@ GoogleMobileAds `12.13.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
+
+## 12120000.0.2
+
+GoogleMobileAds `12.12.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
 
 ## 12120000.0.1
 
@@ -267,6 +388,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 12110000.0.2
+
+GoogleMobileAds `12.11.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 12110000.0.1
 
 GoogleMobileAds `12.11.0` 대응
@@ -283,6 +412,14 @@ APSSPSDK `3.4.0` 이상
 
 2026-08-31
 
+## 12100000.0.2
+
+GoogleMobileAds `12.10.0` 대응
+최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
+APSSPSDK `3.4.0` 이상
+
+2026-12-07
+
 ## 12100000.0.1
 
 GoogleMobileAds `12.10.0` 대응
@@ -298,4 +435,3 @@ GoogleMobileAds `12.10.0` 대응
 APSSPSDK `3.4.0` 이상
 
 2026-08-31
-
